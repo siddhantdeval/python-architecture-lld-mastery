@@ -7,6 +7,34 @@ Bootstrap the FastAPI project, setup Pydantic validation for settings, establish
 
 ---
 
+## 📋 Requirements
+
+### User Stories
+- **As a developer**, I want the app to fail fast on startup if any required configuration (DB URL, secret key) is missing, so I never deploy a misconfigured service.
+- **As an API consumer**, I want every error response to follow a consistent JSON envelope format, so I can write one error handler in my frontend.
+- **As a DevOps engineer**, I want a `/health` endpoint that confirms the service is alive, so I can wire up container health checks.
+- **As a frontend developer**, I want CORS properly configured so my browser-based app can call the API without cross-origin errors.
+
+### Acceptance Criteria
+- [ ] Running `uv run uvicorn app.main:app` boots the server without errors
+- [ ] `GET /health` returns `200 OK` with `{"status": "ok", "environment": "dev"}`
+- [ ] `GET /docs` renders the Swagger UI with the title "TaskFlow API"
+- [ ] Removing `DATABASE_URL` from `.env.dev` causes the app to crash on startup with a clear Pydantic validation error (not a silent fallback)
+- [ ] `GET /nonexistent` returns `{"error": {"code": "HTTP_404", "message": "Not Found", "request_id": "...", "details": {}}}`
+- [ ] `POST /health` with an invalid JSON body returns a `422` with field-level validation details in the error envelope
+- [ ] An unhandled exception in a route returns `{"error": {"code": "INTERNAL_SERVER_ERROR", ...}}` — never a raw stack trace
+- [ ] `docker-compose up -d` brings up PostgreSQL 16, Redis 7, and the app container successfully
+
+### API Surface After This Phase
+
+| Method | Endpoint | Auth | Response |
+|--------|----------|------|----------|
+| GET | `/health` | None | `{"status": "ok", "environment": "dev"}` |
+| GET | `/docs` | None | Swagger UI (disabled in prod) |
+| GET | `/redoc` | None | ReDoc UI (disabled in prod) |
+
+---
+
 ## Checklist
 
 - [x] Run `uv init --app taskflow-api` and configure `pyproject.toml`
@@ -71,12 +99,16 @@ settings = Settings()
 
 ### 4. Custom Error Handling (`app/core/exceptions.py`)
 Ensures all errors returned by the API conform to the standardized format:
-`{"error": {"code": "ERROR_CODE", "message": "Human readable message", "details": {...}}}`
+`{"error": {"code": "ERROR_CODE", "message": "Human readable message", "request_id": "...", "details": {...}}}`
 
 ```python
+import uuid
 from fastapi import FastAPI, HTTPException, Request, status
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
+
+def get_request_id(request: Request) -> str:
+    return getattr(request.state, "request_id", str(uuid.uuid4()))
 
 async def http_exception_handler(request: Request, exc: HTTPException) -> JSONResponse:
     return JSONResponse(
@@ -85,6 +117,7 @@ async def http_exception_handler(request: Request, exc: HTTPException) -> JSONRe
             "error": {
                 "code": f"HTTP_{exc.status_code}",
                 "message": exc.detail,
+                "request_id": get_request_id(request),
                 "details": {}
             }
         }
@@ -103,6 +136,7 @@ async def validation_exception_handler(request: Request, exc: RequestValidationE
             "error": {
                 "code": "VALIDATION_ERROR",
                 "message": "Invalid request payload.",
+                "request_id": get_request_id(request),
                 "details": errors
             }
         }
@@ -116,6 +150,7 @@ async def global_exception_handler(request: Request, exc: Exception) -> JSONResp
             "error": {
                 "code": "INTERNAL_SERVER_ERROR",
                 "message": "An unexpected error occurred.",
+                "request_id": get_request_id(request),
                 "details": {}
             }
         }

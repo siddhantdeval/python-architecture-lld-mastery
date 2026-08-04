@@ -267,6 +267,25 @@ taskflow-api/
 
 ## 📚 Development Phases
 
+> Each phase has a **detailed reference doc** in `docs/` with full requirements, acceptance criteria, and API surface.
+> Click the link below each phase heading for the complete spec.
+
+| Phase | Detailed Doc |
+|-------|-------------|
+| 1 — Foundation & Config | [phase_1_foundation.md](./phase_1_foundation.md) |
+| 2 — Database Layer | [phase_2_database.md](./phase_2_database.md) |
+| 3 — Authentication | [phase_3_auth.md](./phase_3_auth.md) |
+| 4 — Pydantic v2 Deep Dive | [phase_4_pydantic.md](./phase_4_pydantic.md) |
+| 5 — Core CRUD + Repository | [phase_5_crud.md](./phase_5_crud.md) |
+| 6 — RBAC & Tenant Security | [phase_6_rbac.md](./phase_6_rbac.md) |
+| 7 — Background Tasks | [phase_7_background_tasks.md](./phase_7_background_tasks.md) |
+| 8 — File Uploads | [phase_8_file_uploads.md](./phase_8_file_uploads.md) |
+| 9 — WebSockets | [phase_9_websockets.md](./phase_9_websockets.md) |
+| 10 — Caching & Rate Limiting | [phase_10_caching.md](./phase_10_caching.md) |
+| 11 — Testing Strategy | *coming soon* |
+| 12 — Observability | *coming soon* |
+| 13 — Production Polish | *coming soon* |
+
 ---
 
 ### 🟦 Phase 0 — Python Async Mental Model
