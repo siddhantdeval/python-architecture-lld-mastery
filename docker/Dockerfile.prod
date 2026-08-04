@@ -1,0 +1,40 @@
+# ===================================================
+# Stage 1: Build & Dependencies
+# ===================================================
+FROM python:3.12-slim-bookworm AS builder
+COPY --from=ghcr.io/astral-sh/uv:latest /uv /uvbin/uv
+
+WORKDIR /workspace
+
+# Copy dependency manifests
+COPY pyproject.toml uv.lock* ./
+
+# Install production dependencies only (no dev packages)
+RUN /uvbin/uv sync --frozen --no-dev --no-cache
+
+# ===================================================
+# Stage 2: Minimal Secure Runtime
+# ===================================================
+FROM python:3.12-slim-bookworm AS runner
+
+WORKDIR /workspace
+
+# Create non-root system user for security hardening
+RUN addgroup --system appgroup && adduser --system --group appuser
+
+# Copy virtual environment and app source from builder stage
+COPY --from=builder /workspace/.venv /workspace/.venv
+COPY app/ ./app/
+
+# Environment configurations
+ENV PATH="/workspace/.venv/bin:$PATH" \
+    PYTHONUNBUFFERED=1 \
+    ENVIRONMENT=prod
+
+# Switch to unprivileged user
+USER appuser
+
+EXPOSE 8000
+
+# Production ASGI server launch command
+CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000", "--workers", "4"]

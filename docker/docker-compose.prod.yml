@@ -1,0 +1,16 @@
+name: taskflow-prod
+
+services:
+  app:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.prod
+    container_name: taskflow_app_prod
+    ports:
+      - "8000:8000"
+    environment:
+      - ENVIRONMENT=prod
+      - DATABASE_URL=postgresql+asyncpg://postgres:postgres_prod_password@db:5432/taskflow
+      - REDIS_URL=redis://redis:6379/0
+      - SECRET_KEY=change_this_to_a_secure_512_bit_secret_key_in_prod
+    restart: always
