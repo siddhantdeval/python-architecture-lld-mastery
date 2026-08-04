@@ -9,16 +9,16 @@ Bootstrap the FastAPI project, setup Pydantic validation for settings, establish
 
 ## Checklist
 
-- [ ] Run `uv init --app taskflow-api` and configure `pyproject.toml`
-- [ ] Add dependencies: `fastapi`, `uvicorn[standard]`, `pydantic-settings`
-- [ ] Scaffold the project directories with empty `__init__.py` files
-- [ ] Create `app/core/config.py` using `pydantic-settings`
-- [ ] Create `app/core/exceptions.py` for global JSON response error envelopes
-- [ ] Create `app/main.py` with Lifespan context manager, CORS middleware, and `/health` route
-- [ ] Create `.env.example`, `.env.dev`
-- [ ] Create `Dockerfile` and `docker-compose.yml`
-- [ ] Boot stack via `docker-compose up -d --build`
-- [ ] Verify health status via `GET /health` and access `GET /docs`
+- [x] Run `uv init --app taskflow-api` and configure `pyproject.toml`
+- [x] Add dependencies: `fastapi`, `uvicorn[standard]`, `pydantic-settings`
+- [x] Scaffold the project directories with empty `__init__.py` files
+- [x] Create `app/core/config.py` using `pydantic-settings`
+- [x] Create `app/core/exceptions.py` for global JSON response error envelopes
+- [x] Create `app/main.py` with Lifespan context manager, CORS middleware, and `/health` route
+- [x] Create `.env.example`, `.env.dev`
+- [x] Create `Dockerfile` and `docker-compose.yml`
+- [x] Boot stack via `docker-compose up -d --build`
+- [x] Verify health status via `GET /health` and access `GET /docs`
 
 ---
 

@@ -79,7 +79,7 @@ uv run python scripts/seed.py
 | Phase | Name | Status | Stop Point | SP Status |
 |-------|------|--------|------------|-----------|
 | 0 | Async Mental Model | `[ ]` | 0.A Async Check | `[ ]` |
-| 1 | Foundation & Config | `[ ]` | 1.A Config Check | `[ ]` |
+| 1 | Foundation & Config | `[x]` | 1.A Config Check | `[x]` |
 | 2 | Database Layer | `[ ]` | 2.A ORM Check | `[ ]` |
 | 3 | Authentication | `[ ]` | 3.A Auth Security | `[ ]` |
 | 4 | Pydantic v2 Deep Dive | `[ ]` | 4.A Pydantic Check | `[ ]` |
