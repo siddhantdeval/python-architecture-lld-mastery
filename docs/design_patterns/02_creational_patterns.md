@@ -265,3 +265,17 @@ q1_report.title = "Q1 Financial Report"
 ### When to Use vs. Avoid
 - ✅ **Use when**: Direct object creation is computationally expensive (e.g. requires network/disk operations) and copying an existing instance is faster.
 - ❌ **Avoid when**: Object state is simple and cheap to construct via `__init__`.
+
+---
+
+## ⏭️ Next Recommended Topics / Learning Path
+
+Based on Creational design patterns covered here, proceed to:
+
+1. **[03. Structural Design Patterns](03_structural_patterns.md)**  
+   *Why Next:* Learn how to compose objects into larger structures using Adapter, Decorator, Facade, Proxy, and Repository patterns.
+2. **[05. Dependency Injection & Inversion of Control](05_dependency_injection.md)**  
+   *Why Next:* Move beyond manual factory methods to framework-assisted Dependency Injection (`__init__` & FastAPI `Depends()`).
+3. **[Python Architecture: 05. Advanced Python Concepts](../python_architecture/05_advanced_python_concepts.md)**  
+   *Why Next:* Deep-dive into metaclasses (`__init_subclass__`) used in Singleton and Factory registrations.
+

@@ -231,3 +231,17 @@ fetcher = CachingDataProxy(RemoteAPIFetcher())
 fetcher.fetch_data("user_100") # Remote call executed
 fetcher.fetch_data("user_100") # Cache hit!
 ```
+
+---
+
+## ⏭️ Next Recommended Topics / Learning Path
+
+Based on Structural design patterns covered here, proceed to:
+
+1. **[04. Behavioral Design Patterns](04_behavioral_patterns.md)**  
+   *Why Next:* Learn how objects interact and communicate using Strategy, Observer, Command, State, and Chain of Responsibility patterns.
+2. **[05. Dependency Injection & Inversion of Control](05_dependency_injection.md)**  
+   *Why Next:* Combine Repository & Unit of Work patterns with FastAPI `Depends()` dependency injection.
+3. **[LLD Challenge 2: Multi-Acquirer Payment Router](../lld_challenges/00_problem_statements.md#challenge-2-multi-acquirer-payment-gateway-router)**  
+   *Why Next:* Apply Strategy & Adapter patterns to build a fault-tolerant multi-acquirer payment gateway.
+

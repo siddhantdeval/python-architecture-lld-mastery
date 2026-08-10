@@ -283,3 +283,17 @@ print(chain.handle(req2)) # 403 Forbidden
 req3 = Request(user_role="admin", is_authenticated=True, data="secret")
 print(chain.handle(req3)) # 200 OK: Processed 'secret'
 ```
+
+---
+
+## ⏭️ Next Recommended Topics / Learning Path
+
+Based on Behavioral design patterns covered here, proceed to:
+
+1. **[05. Dependency Injection & Inversion of Control](05_dependency_injection.md)**  
+   *Why Next:* Learn how to inject behavior strategies and command processors using dependency injection containers.
+2. **[LLD Challenge 3: Pluggable Notification Engine](../lld_challenges/00_problem_statements.md#challenge-3-pluggable-multi-channel-event-notification-engine)**  
+   *Why Next:* Practice building an event-driven Observer & Decorator notification engine.
+3. **[LLD Challenge 5: Ride-Sharing Dispatch Engine](../lld_challenges/00_problem_statements.md#challenge-5-ride-sharing-dispatch--dynamic-fare-calculation-engine)**  
+   *Why Next:* Practice building a state machine (`TripState`) and dynamic pricing strategy calculator.
+

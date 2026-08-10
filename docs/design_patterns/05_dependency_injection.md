@@ -214,3 +214,17 @@ class OrderService:
 | **Coupling** | High (hardcoded to specific database driver). | Low (decoupled via interfaces/protocols). |
 | **Testing** | Requires monkey-patching global module imports. | Pass mock objects or use `dependency_overrides`. |
 | **Maintainability** | Changing DB client requires modifying business logic. | Swap injected provider without touching business code. |
+
+---
+
+## ⏭️ Next Recommended Topics / Learning Path
+
+Based on Dependency Injection and Inversion of Control covered here, proceed to:
+
+1. **[06. SOLID Principles in Python Context](06_solid_principles.md)**  
+   *Why Next:* Connect Dependency Inversion (DIP) to the full suite of SOLID architectural principles.
+2. **[Python Architecture: 08. OOP Principles](../python_architecture/08_oop_principles.md)**  
+   *Why Next:* Understand how composition and constructor injection satisfy object-oriented abstraction.
+3. **[Python OOP LLD Challenges Suite](../lld_challenges/00_problem_statements.md)**  
+   *Why Next:* Apply Dependency Injection to build modular, testable low-level system designs.
+

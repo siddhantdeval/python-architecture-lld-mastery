@@ -46,6 +46,15 @@ This directory contains comprehensive, technical documentation covering software
    - **Liskov Substitution (LSP)**: Fulfilling base class behavioral contracts without exceptions.
    - **Interface Segregation (ISP)**: Small single-purpose protocols vs fat ABC interfaces.
    - **Dependency Inversion (DIP)**: Depending on abstractions via `__init__` constructor injection.
+   - *(Note: For the 4 Pillars of OOP & Composition vs Inheritance, see [08. OOP Principles](../python_architecture/08_oop_principles.md))*
+
+7. [07. Database Access & ORM Patterns](07_database_and_orm_patterns.md)
+   - Repository Pattern, Unit of Work Pattern, Identity Map.
+   - Resolving N+1 Query problems with `selectinload` vs `joinedload`.
+
+8. [08. Domain-Driven Design & Clean Architecture](08_ddd_and_clean_architecture.md)
+   - Entities vs Value Objects vs Aggregates.
+   - Ports and Adapters (Hexagonal Architecture) in Python backends.
 
 ---
 

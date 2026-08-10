@@ -101,3 +101,17 @@ Before introducing a design pattern, run through this 5-question decision filter
 - [ ] **5. Premature Generalization**: Am I building this to solve a real business problem, or just to make the architecture "look sophisticated"?
 
 > **Rule of Thumb**: In Python, modules are natural singletons, functions are first-class objects, and dynamic duck typing often replaces rigid class hierarchies. Use patterns where they add tangible value, not as a default template.
+
+---
+
+## ⏭️ Next Recommended Topics / Learning Path
+
+Based on pattern classification and trade-off evaluation covered here, proceed to:
+
+1. **[06. SOLID Principles in Python Context](06_solid_principles.md)**  
+   *Why Next:* Master the 5 fundamental architectural principles (SRP, OCP, LSP, ISP, DIP) before applying individual design patterns.
+2. **[02. Creational Design Patterns](02_creational_patterns.md)**  
+   *Why Next:* Learn how to instantiate objects flexibly using Factory Method, Abstract Factory, Singleton, and Builder patterns.
+3. **[Python Architecture: 08. OOP Principles](../python_architecture/08_oop_principles.md)**  
+   *Why Next:* Understand Python's 4 Pillars of OOP and Composition vs Inheritance.
+

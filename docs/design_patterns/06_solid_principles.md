@@ -1,5 +1,10 @@
 # SOLID Principles in Python
 
+> **Related Architectural References:**
+> - For the 4 Pillars of OOP (Encapsulation, Abstraction, Inheritance, Polymorphism) & Composition vs Inheritance, see **[08. OOP Principles in Python](../python_architecture/08_oop_principles.md)**.
+> - For CPython Class Mechanics, MRO, `__slots__`, and `@dataclass`, see **[06. OOP & Inheritance in Python](../python_architecture/06_oop_and_inheritance.md)**.
+> - For practical LLD interview challenges applying SOLID, see **[Python OOP LLD Suite](../lld_challenges/00_problem_statements.md)**.
+
 ## Overview
 The **SOLID** principles are 5 fundamental object-oriented design guidelines established by Robert C. Martin ("Uncle Bob"). While originally conceived for statically typed languages like C++ and Java, SOLID principles apply directly to modern Python software design.
 
@@ -295,3 +300,17 @@ class OrderService:
 | **L** (Liskov Substitution) | Subclasses breaking parent expectations. | Respect method contracts; avoid `NotImplementedError` in child classes. |
 | **I** (Interface Segregation) | Classes forced to implement unneeded methods. | Small, single-method `Protocol` interfaces instead of giant `ABC`s. |
 | **D** (Dependency Inversion) | Business logic tied to low-level infrastructure. | Constructor Injection (`__init__`) and FastAPI `Depends()` providers. |
+
+---
+
+## ⏭️ Next Recommended Topics / Learning Path
+
+Based on SOLID principles covered here, proceed to:
+
+1. **[05. Dependency Injection (DI) & Inversion of Control (IoC)](05_dependency_injection.md)**  
+   *Why Next:* Deep-dive into practical constructor injection and FastAPI `Depends()` for Dependency Inversion (DIP).
+2. **[Python Architecture: 08. Object-Oriented Programming (OOP) Principles](../python_architecture/08_oop_principles.md)**  
+   *Why Next:* Connect SOLID architectural guidelines back to the 4 Pillars of OOP and Composition vs Inheritance.
+3. **[Python OOP LLD Challenges Suite](../lld_challenges/00_problem_statements.md)**  
+   *Why Next:* Solve production-grade low-level design interview problems using SOLID principles.
+
