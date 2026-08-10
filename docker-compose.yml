@@ -20,21 +20,21 @@ services:
     ports:
       - "6379:6379"
 
-  app:
-    build: .
-    container_name: taskflow_app
-    ports:
-      - "8000:8000"
-    environment:
-      - ENVIRONMENT=dev
-      - DATABASE_URL=postgresql+asyncpg://postgres:postgres@db:5432/taskflow
-      - REDIS_URL=redis://redis:6379/0
-    depends_on:
-      - db
-      - redis
-    volumes:
-      - .:/workspace
-      - /workspace/.venv
+  # app:
+  #   build: .
+  #   container_name: taskflow_app
+  #   ports:
+  #     - "8000:8000"
+  #   environment:
+  #     - ENVIRONMENT=dev
+  #     - DATABASE_URL=postgresql+asyncpg://postgres:postgres@db:5432/taskflow
+  #     - REDIS_URL=redis://redis:6379/0
+  #   depends_on:
+  #     - db
+  #     - redis
+  #   volumes:
+  #     - .:/workspace
+  #     - /workspace/.venv
 
 
 volumes:
