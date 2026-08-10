@@ -89,3 +89,17 @@ Because `eval()` runs at framework initialization (after the module has finished
 
 - **Python 3.9 Compatibility**: Always include `from __future__ import annotations` at the top of files using `X | Y` union syntax or ORM models.
 - **ORM Model References**: In SQLAlchemy models (`app/db/models/`), using postponed annotations allows writing `Mapped[Organization]` instead of quoted `Mapped["Organization"]`.
+
+---
+
+## ⏭️ Next Recommended Topics / Learning Path
+
+Based on the typing system and annotations mechanics covered here, proceed to:
+
+1. **[06. Object-Oriented Programming & Inheritance](06_oop_and_inheritance.md)**  
+   *Why Next:* Apply static typing annotations to class hierarchies, abstract methods (`abc.ABC`), and protocol classes (`typing.Protocol`).
+2. **[08. Object-Oriented Programming (OOP) Principles](08_oop_principles.md)**  
+   *Why Next:* Learn how `typing.Protocol` enables structural subtyping for Interface Segregation and Dependency Inversion.
+3. **[05. Advanced Python Concepts](05_advanced_python_concepts.md)**  
+   *Why Next:* Explore descriptor type annotations (`Mapped[T]`) and parameterized decorators.
+

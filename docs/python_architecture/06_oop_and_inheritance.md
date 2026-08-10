@@ -1,5 +1,7 @@
 # Object-Oriented Programming & Inheritance in Python
 
+> **Related Document:** For an in-depth breakdown of the Four Pillars of OOP (Encapsulation, Abstraction, Inheritance, Polymorphism) and SOLID Principles in Python, see [08. Object-Oriented Programming (OOP) Principles](08_oop_principles.md).
+
 ## Overview
 This document provides a comprehensive, technically precise reference for Python's object-oriented programming model: class construction, attribute resolution, all inheritance patterns, method resolution order (MRO), abstract base classes, and protocol-based structural typing. Every concept is grounded with code examples drawn from real-world patterns found in frameworks like FastAPI, SQLAlchemy, and Pydantic.
 
@@ -496,3 +498,17 @@ class Config:
 | **Composition** | Constructor dependency injection | Preferred over deep inheritance for testability. |
 | **`__slots__`** | Fixed C struct replaces `__dict__` | 40-60% memory reduction for high-instance-count classes. |
 | **`@dataclass`** | Auto-generates `__init__`, `__repr__`, `__eq__` | Boilerplate-free data containers; use `field(default_factory=...)` for mutables. |
+
+---
+
+## ⏭️ Next Recommended Topics / Learning Path
+
+Based on CPython class construction, MRO, and inheritance mechanics covered here, proceed to:
+
+1. **[08. Object-Oriented Programming (OOP) Principles](08_oop_principles.md)**  
+   *Why Next:* Master the 4 Pillars of OOP (Encapsulation, Abstraction, Inheritance, Polymorphism) and Composition vs Inheritance.
+2. **[Design Patterns: SOLID Principles](../design_patterns/06_solid_principles.md)**  
+   *Why Next:* Apply class inheritance and protocols to build SOLID-compliant systems.
+3. **[Design Patterns: Creational Patterns](../design_patterns/02_creational_patterns.md)**  
+   *Why Next:* Learn how Factory and Singleton patterns utilize class inheritance and metaclasses.
+

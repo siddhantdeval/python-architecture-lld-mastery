@@ -136,3 +136,17 @@ async def good_hash(password: str):
     hashed = await asyncio.to_thread(bcrypt.hashpw, password.encode(), bcrypt.gensalt(14))
     return {"hash": hashed.decode()}
 ```
+
+---
+
+## ⏭️ Next Recommended Topics / Learning Path
+
+Based on WSGI, ASGI, and asyncio execution models covered here, proceed to:
+
+1. **[04. Node.js to Python Mental Model & Interview Guide](04_nodejs_to_python_mental_model.md)**  
+   *Why Next:* Compare Node.js's libuv event loop with Python's asyncio single-threaded event loop model.
+2. **[Design Patterns: Behavioral Patterns](../design_patterns/04_behavioral_patterns.md)**  
+   *Why Next:* Implement async event-driven Observer pub/sub systems and middleware processing pipelines.
+3. **[LLD Challenge 1: In-Memory API Rate Limiter](../lld_challenges/00_problem_statements.md#challenge-1-in-memory-api-rate-limiter-system)**  
+   *Why Next:* Put time-based state mechanics and thread-safety locks into practice.
+

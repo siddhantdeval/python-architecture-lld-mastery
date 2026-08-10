@@ -90,3 +90,17 @@ When importing a module, Python checks whether the `.pyc` file is valid using on
 ```
 
 > **Note**: Deleting `__pycache__` is completely safe. Python will re-compile modules on the next import. `.pyc` files should always be added to `.gitignore`.
+
+---
+
+## ⏭️ Next Recommended Topics / Learning Path
+
+Based on the CPython bytecode and interpreter fundamentals covered here, proceed to:
+
+1. **[07. Built-in Data Types, Methods & Operations](07_builtin_data_types.md)**  
+   *Why Next:* Learn how CPython represents data structures (scalars, lists, dicts) at the object memory level.
+2. **[02. Typing Ecosystem & Postponed Annotations](02_typing_and_annotations.md)**  
+   *Why Next:* Understand how CPython's AST stringifies type annotations via PEP 563.
+3. **[03. Web Execution Models: WSGI, ASGI & asyncio](03_wsgi_asgi_and_asyncio.md)**  
+   *Why Next:* Explore how the GIL affects concurrent event loops and threadpool offloading.
+

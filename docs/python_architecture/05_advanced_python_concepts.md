@@ -203,3 +203,17 @@ class PayPalPayment(BasePlugin, plugin_name="paypal"):
 | **Generators** | `yield`, `yield from`, `next()` | Memory-efficient streaming of large datasets or DB chunk reading. |
 | **Descriptors** | `__get__`, `__set__`, `__set_name__` | Custom attribute access, validation, ORM field mappings (`Mapped[T]`). |
 | **Metaclasses** | `type`, `__init_subclass__` | Dynamic class creation, auto-registration, and ORM model discovery. |
+
+---
+
+## ⏭️ Next Recommended Topics / Learning Path
+
+Based on the advanced data model concepts, descriptors, and metaclasses covered here, proceed to:
+
+1. **[06. Object-Oriented Programming & Inheritance](06_oop_and_inheritance.md)**  
+   *Why Next:* See how descriptors and `__init_subclass__` power class inheritance, MRO, and `@dataclass`.
+2. **[Design Patterns: Creational Patterns](../design_patterns/02_creational_patterns.md)**  
+   *Why Next:* Use metaclasses and factory decorators to build Singleton and Factory patterns.
+3. **[Design Patterns: Structural Patterns](../design_patterns/03_structural_patterns.md)**  
+   *Why Next:* Learn how descriptors and function decorators implement Python structural patterns.
+

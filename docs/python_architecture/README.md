@@ -60,6 +60,20 @@ This directory contains in-depth, technical documentation covering Python intern
    - `bytes` / `bytearray`, `None` identity checks, Iterator protocol.
    - Performance complexity cheat sheet (O(1) vs O(n) lookups).
 
+8. [08. Object-Oriented Programming (OOP) Principles](08_oop_principles.md)
+   - The Four Pillars of OOP (Encapsulation, Abstraction, Inheritance, Polymorphism) in Python.
+   - Property getters/setters (`@property`) vs getter/setter methods.
+   - Abstraction mechanics: Nominal (`abc.ABC`) vs Structural (`typing.Protocol`).
+   - Polymorphism: Subtype, Duck Typing & Ad-hoc (`@singledispatch`).
+   - SOLID Principles in Python with real-world architectural examples.
+   - Composition vs Inheritance ("Favor Composition over Inheritance").
+
+9. [09. Concurrency, Multithreading & asyncio](09_concurrency_multithreading_and_asyncio.md)
+   - CPython GIL mechanics & memory isolation.
+   - `threading` vs `multiprocessing` vs `asyncio` trade-off matrix.
+   - Lock primitives (`RLock`, `Semaphore`) & race condition prevention.
+   - `ThreadPoolExecutor` and `ProcessPoolExecutor` task offloading.
+
 ---
 
 ## 🔗 Concept Dependency Map
@@ -80,8 +94,10 @@ This directory contains in-depth, technical documentation covering Python intern
          ▼                                          ┌────────────┴────────────┐
 ┌─────────────────┐                                 ▼                         ▼
 │ 02. Typing      │                        ┌────────────────┐       ┌────────────────┐
-│ PEP 563 (Eval)  │                        │ 05. Advanced   │       │ 04. Node.js    │
-└─────────────────┘                        │ Dunders/Decos  │       │ Mental Model   │
-                                           └────────────────┘       └────────────────┘
+│ PEP 563 (Eval)  │                        │ 05. Advanced   │       │ 08. OOP        │
+└─────────────────┘                        │ Dunders/Decos  │       │ Principles &   │
+                                           └────────────────┘       │ SOLID          │
+                                                                    └────────────────┘
 ```
+
 

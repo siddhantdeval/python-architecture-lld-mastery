@@ -149,3 +149,17 @@ To modify an outer variable inside a function, Python requires explicit scope ke
 
 3. **Q: How do Python context managers ensure cleanup during exceptions?**
    > *A: `__exit__` (or `__aexit__`) receives exception details (`exc_type`, `exc_val`, `exc_tb`) and executes cleanup logic before the exception propagates.*
+
+---
+
+## ⏭️ Next Recommended Topics / Learning Path
+
+Based on the Node.js to Python mental mapping covered here, proceed to:
+
+1. **[05. Advanced Python Concepts & Design Patterns](05_advanced_python_concepts.md)**  
+   *Why Next:* Deep-dive into function decorators, generators, descriptors, and metaclasses.
+2. **[Design Patterns: Dependency Injection & IoC](../design_patterns/05_dependency_injection.md)**  
+   *Why Next:* Compare Node.js dependency patterns with Python's constructor injection and FastAPI `Depends()`.
+3. **[06. Object-Oriented Programming & Inheritance](06_oop_and_inheritance.md)**  
+   *Why Next:* Understand Python class object mechanics vs JavaScript prototype chains.
+

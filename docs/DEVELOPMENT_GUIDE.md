@@ -1105,7 +1105,19 @@ Phase 13 → Production-ready. Documented. Secure. Smoke tested.
 - [structlog](https://www.structlog.org/en/stable/)
 - [uv Documentation](https://docs.astral.sh/uv/)
 
----
-
 *Last updated: Phase 0 — in progress*
 *Update the Progress Tracker table above as you complete each phase.*
+
+---
+
+## ⏭️ Next Recommended Topics / Learning Path
+
+Based on the development guide and application building journey covered here, proceed to:
+
+1. **[Python Architecture Reference Suite](python_architecture/README.md)**  
+   *Why Next:* Deepen your understanding of CPython internals, typing, WSGI/ASGI execution models, and data structures.
+2. **[Software Design Patterns Suite](design_patterns/README.md)**  
+   *Why Next:* Learn how to structure scalable services using Creational, Structural, Behavioral, and SOLID patterns.
+3. **[Python OOP LLD Challenges Suite](lld_challenges/00_problem_statements.md)**  
+   *Why Next:* Practice solving real-world Low-Level Design interview problems from Easy to Medium level.
+

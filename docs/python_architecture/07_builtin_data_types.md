@@ -556,3 +556,17 @@ Need a null/sentinel value?              ──► None
 Need precise decimal arithmetic?         ──► decimal.Decimal
 Need date/time values?                   ──► datetime.datetime
 ```
+
+---
+
+## ⏭️ Next Recommended Topics / Learning Path
+
+Based on built-in data types, container complexity, and mutability rules covered here, proceed to:
+
+1. **[05. Advanced Python Concepts & Design Patterns](05_advanced_python_concepts.md)**  
+   *Why Next:* Learn how data structures implement custom iteration protocols (`__iter__`, `__next__`), generators, and dunders.
+2. **[06. Object-Oriented Programming & Inheritance](06_oop_and_inheritance.md)**  
+   *Why Next:* Explore how custom classes use `__slots__` and `@dataclass` to optimize memory over standard `dict` containers.
+3. **[LLD Challenge 4: Multi-Tiered LRU Cache with TTL](../lld_challenges/00_problem_statements.md#challenge-4-multi-tiered-in-memory-lru-cache-with-ttl)**  
+   *Why Next:* Implement custom Doubly Linked List + Hash Map data structures in Python from scratch.
+
